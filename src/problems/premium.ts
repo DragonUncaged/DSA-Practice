@@ -109,10 +109,26 @@ const PREMIUM: Row[] = [
   ['The Maze II', 'Medium', 'the-maze-ii'],
 ]
 
+/**
+ * FAANG picks - a short, hand-picked set of premium problems that keep coming
+ * up in recent interview reports (LeetCode Discuss write-ups, Hello Interview's
+ * question timelines, published most-asked lists). Kept deliberately small;
+ * the companies each one is reported from are noted beside it, and every
+ * pick opens in the player.
+ */
+const FAANG_PICKS: Row[] = [
+  ['Buildings With an Ocean View', 'Medium', 'buildings-with-an-ocean-view'], // Meta
+  ['Dot Product of Two Sparse Vectors', 'Medium', 'dot-product-of-two-sparse-vectors'], // Meta
+  ['Lowest Common Ancestor of a Binary Tree III', 'Medium', 'lowest-common-ancestor-of-a-binary-tree-iii'], // Meta
+  ['Minimum Knight Moves', 'Medium', 'minimum-knight-moves'], // Google, Meta, LinkedIn, Uber
+  ['Employee Free Time', 'Hard', 'employee-free-time'], // Google, Amazon
+  ['Max Stack', 'Hard', 'max-stack'], // LinkedIn, Confluent
+]
+
 const DIFFS: Difficulty[] = ['Easy', 'Medium', 'Hard']
 
-/** Easy, Medium, Hard - the only grouping the source supports. */
-export const PREMIUM_GROUPS: { name: string; items: SheetEntry[] }[] = DIFFS.map((name) => ({
+/** Easy, Medium, Hard - the only grouping the source supports - then the FAANG picks. */
+export const PREMIUM_GROUPS: { name: string; items: SheetEntry[] }[] = DIFFS.map((name): { name: string; items: SheetEntry[] } => ({
   name,
   items: toEntries(
     name,
@@ -123,4 +139,15 @@ export const PREMIUM_GROUPS: { name: string; items: SheetEntry[] }[] = DIFFS.map
     })),
     PROBLEM_IDS,
   ),
-}))
+})).concat({
+  name: 'FAANG picks',
+  items: toEntries(
+    'FAANG picks',
+    FAANG_PICKS.map(([title, difficulty, leetcodeSlug]) => ({
+      title,
+      difficulty,
+      leetcode: `https://leetcode.com/problems/${leetcodeSlug}/`,
+    })),
+    PROBLEM_IDS,
+  ),
+})

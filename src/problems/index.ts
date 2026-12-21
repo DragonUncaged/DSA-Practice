@@ -136,6 +136,10 @@ import { theJudgesGiveProblem } from './the-judges-give-problem'
 import { twitchWords } from './twitch-words'
 // --- end Google company track ---------------------------------------------
 
+// --- FAANG picks -----------------------------------------------------------
+// Hand-picked premium problems from recent FAANG interview reports.
+import { FAANG_PICKS_PROBLEMS } from './faang-picks-index'
+
 // --- LeetCode Premium ------------------------------------------------------
 // The whole track comes in through one array; none of it carries a trace.
 import { PREMIUM_PROBLEMS } from './premium-index'
@@ -284,6 +288,9 @@ export const PROBLEMS: Problem[] = [
   theJudgesGiveProblem,
   qualityInspection,
   // end Google company track
+
+  // FAANG picks (practice-only)
+  ...FAANG_PICKS_PROBLEMS,
 
   // LeetCode Premium
   ...PREMIUM_PROBLEMS,
