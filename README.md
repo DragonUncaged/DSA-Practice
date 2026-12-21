@@ -17,7 +17,8 @@ backend. Progress, drafts and settings live in the browser's `localStorage`.
 | Blind 75 | `/practice` | 75, every one with a trace |
 | SDE Sheet | `/sde` | 188 over 27 days; 56 open in the player, the rest link out to LeetCode |
 | Google | `/company/google` | 62 |
-| Premium | `/premium` | 89 LeetCode Premium problems, grouped by difficulty |
+| Premium | `/premium` | 89 LeetCode Premium problems grouped by difficulty, plus 6 hand-picked FAANG picks |
+
 
 In total there are 220 problems: 76 have a trace, 217 can be run in Practice
 (13 of them are class-style design problems), and 3 are statement-only.
