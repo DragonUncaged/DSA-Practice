@@ -140,6 +140,10 @@ import { twitchWords } from './twitch-words'
 // The whole track comes in through one array; none of it carries a trace.
 import { PREMIUM_PROBLEMS } from './premium-index'
 
+// --- SDE Sheet -------------------------------------------------------------
+// Sheet rows no other track covers, practice-only, through one array.
+import { SDE_PROBLEMS } from './sde-index'
+
 /**
  * Every registered problem: the Blind 75, each with a hand-authored trace,
  * then the other tracks' problems, most of which are practice-only — tests and
@@ -287,6 +291,9 @@ export const PROBLEMS: Problem[] = [
 
   // LeetCode Premium
   ...PREMIUM_PROBLEMS,
+
+  // SDE Sheet
+  ...SDE_PROBLEMS,
 ]
 
 export const byId = (id: string) => PROBLEMS.find((p) => p.id === id)
