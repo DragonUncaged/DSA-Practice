@@ -19,9 +19,8 @@ backend. Progress, drafts and settings live in the browser's `localStorage`.
 | Google | `/company/google` | 62 |
 | Premium | `/premium` | 89 LeetCode Premium problems grouped by difficulty, plus 6 hand-picked FAANG picks |
 
-
-In total there are 220 problems: 76 have a trace, 217 can be run in Practice
-(13 of them are class-style design problems), and 3 are statement-only.
+In total there are 226 problems: 76 have a trace, 223 can be run in Practice
+(14 of them are class-style design problems), and 3 are statement-only.
 Progress is stored per problem, so a problem that appears on two tracks is
 solved on both at once.
 
