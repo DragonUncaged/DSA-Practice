@@ -233,7 +233,20 @@ const META: [string, string, string, string, Difficulty][] = [
   ['robot-room-cleaner', 'Robot Room Cleaner', 'Hard', 'Design', 'Hard'],
   ['the-maze', 'The Maze', 'Medium', 'BFS', 'Medium'],
   ['the-maze-iii', 'The Maze III', 'Hard', 'Dijkstra', 'Hard'],
-  ['the-maze-ii', 'The Maze II', 'Medium', 'Dijkstra', 'Medium'],]
+  ['the-maze-ii', 'The Maze II', 'Medium', 'Dijkstra', 'Medium'],
+  ['sort-colors', 'Sort Colors', 'Array', 'Dutch National Flag', 'Medium'],
+  ['next-permutation', 'Next Permutation', 'Array', 'Pivot + Reverse Suffix', 'Medium'],
+  ['find-the-duplicate-number', 'Find the Duplicate Number', 'Array', 'Fast and Slow Pointers', 'Medium'],
+  ['majority-element', 'Majority Element', 'Array', 'Boyer-Moore Voting', 'Easy'],
+  ['trapping-rain-water', 'Trapping Rain Water', 'Array', 'Two Pointers', 'Hard'],
+  ['median-of-two-sorted-arrays', 'Median of Two Sorted Arrays', 'Binary Search', 'Binary Search on a Partition', 'Hard'],
+  ['kth-largest-element-in-an-array', 'Kth Largest Element in an Array', 'Heap', 'Min-Heap of Size k', 'Medium'],
+  ['lru-cache', 'LRU Cache', 'Design', 'Hash Map + Doubly Linked List', 'Medium'],
+  ['largest-rectangle-in-histogram', 'Largest Rectangle in Histogram', 'Stack', 'Monotonic Stack', 'Hard'],
+  ['sliding-window-maximum', 'Sliding Window Maximum', 'Array', 'Monotonic Deque', 'Hard'],
+  ['rotting-oranges', 'Rotting Oranges', 'Graph', 'Multi-source BFS', 'Medium'],
+  ['edit-distance', 'Edit Distance', 'Dynamic Programming', '2D DP', 'Medium'],
+]
 
 export const PROBLEM_META: ProblemMeta[] = META.map(
   ([id, title, group, pattern, difficulty]) => ({ id, title, group, pattern, difficulty }),
